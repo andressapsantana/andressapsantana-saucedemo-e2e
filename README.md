@@ -29,3 +29,10 @@ Testes E2E e de regressão para https://www.saucedemo.com usando **Page Object M
 1. Login com sucesso / usuário bloqueado
 2. Compra E2E (ordena Z→A, adiciona os 2 primeiros, valida badge, carrinho, soma e mensagem final)
 3. Campos obrigatórios do checkout (First Name, Last Name, Postal Code)
+
+## Evidências
+
+- Relatório HTML: `npx playwright show-report` (gerado em `playwright-report/`).
+- Screenshots de cada teste: pasta `evidences/`.
+- Em falhas, o Playwright também guarda screenshot, vídeo e trace em `test-results/`.
+- O GitHub Actions executa os testes a cada push e publica o relatório como artefato.
