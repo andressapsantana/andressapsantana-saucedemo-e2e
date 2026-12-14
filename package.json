@@ -1,0 +1,16 @@
+{
+  "name": "saucedemo-e2e",
+  "version": "1.0.0",
+  "description": "Testes E2E e de regressão do Swag Labs com Playwright + POM",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "install:browsers": "playwright install --with-deps chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}
